@@ -1,18 +1,25 @@
 ## About Me: 👋
 
 - 🔭 I’m currently working on
+- 
    Full stack development projects
 - 🌱 I’m currently learning
+- 
    Backend development and project deployment
 - 👯 I’m looking to collaborate on
+- 
    Open source projects
 - 💬 Ask me about
+- 
    Career development and learning
 - 📫 How to reach me:
+- 
    @7488220175
 - 😄 Pronouns:
+- 
    he/him
 - ⚡ Fun fact:
+- 
    I enjoy learning new things while creating things from scratch and gaining practical experience
 
   ---
